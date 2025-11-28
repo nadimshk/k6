@@ -1,0 +1,21 @@
+{
+    "name": "k6-api-testing-framework",
+    "version": "1.0.0",
+    "description": "Simple k6 API testing framework with utilities for response checking and CSV data handling",
+    "scripts": {
+        "test": "k6 run tests/scenario.exec.js",
+        "test:report": "k6 run tests/scenario.exec.js && start reports/summary.html",
+        "test:iterations": "k6 run -e EXECUTION_MODE=iterations -e VUS=1 -e ITERATIONS=5 tests/scenario.exec.js",
+        "test:duration": "k6 run -e EXECUTION_MODE=duration -e VUS=1 -e DURATION=30s tests/scenario.exec.js",
+        "test:get": "k6 run APIs/get-test.js",
+        "test:post": "k6 run APIs/post-test.js"
+    },
+    "keywords": [
+        "k6",
+        "api-testing",
+        "performance-testing",
+        "swagger"
+    ],
+    "author": "",
+    "license": "ISC"
+}
